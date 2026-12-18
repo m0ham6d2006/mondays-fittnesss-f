@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Practice membership registration form for Monday's Fitness, a student gym website concept.">
+    <title>Monday's Fitness | Membership Registration</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body data-page="register">
+    <!-- The shared header helps the website feel consistent. -->
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="site-name" href="index.html">Monday's Fitness</a>
+            <p class="tagline">No excuses, even on Mondays.</p>
+        </div>
+    </header>
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="wrap nav-links">
+            <a href="index.html">Home</a>
+            <a class="current" aria-current="page" href="register.html">Membership Registration</a>
+            <a href="creativity.html">Workout Tracker</a>
+        </div>
+    </nav>
+
+    <main class="wrap">
+        <section class="page-section">
+            <h1>Membership Registration</h1>
+            <p>Fill out the form to see how a Monday's Fitness registration could work. This is a class demo, so no membership will actually be created or paid for.</p>
+            <figure class="narrow-image">
+                <img src="images/gym-membership.jpg" alt="Gym reception and welcome desk">
+                <figcaption>Reception and membership desk.</figcaption>
+            </figure>
+        </section>
+
+        <!-- The membership comparison uses a header row and accessible table headings. -->
+        <section class="page-section" id="plans">
+            <h2>Compare Plans</h2>
+            <div class="table-scroll">
+                <table>
+                    <caption>Proposed memberships and policies</caption>
+                    <thead>
+                        <tr><th scope="col">Membership</th><th scope="col">Price / Month</th><th scope="col">Benefits</th><th scope="col">Cancellation</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Basic</td><td>$25</td><td>24/7 gym access</td><td>Monthly plan, notice required</td></tr>
+                        <tr><td>Premium</td><td>$40</td><td>24/7 gym access and classes</td><td>Monthly plan, notice required</td></tr>
+                        <tr><td>Student</td><td>$20</td><td>Gym access with student ID</td><td>Monthly plan, notice required</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="small-note">All rates and policies are examples for the website project.</p>
+        </section>
+
+        <section class="page-section" id="registration">
+            <h2>Join Monday's Fitness</h2>
+            <div class="form-layout">
+                <div>
+                    <!-- novalidate lets the external JavaScript show custom error messages. -->
+                    <form id="registration-form" novalidate>
+                        <fieldset>
+                            <legend>Personal Information</legend>
+                            <div class="field">
+                                <label for="member-name">Full name <span aria-hidden="true">*</span></label>
+                                <input id="member-name" name="fullName" type="text" autocomplete="name" placeholder="First and last name" required aria-describedby="name-error">
+                                <span id="name-error" class="error-message" aria-live="polite"></span>
+                            </div>
+                            <div class="field">
+                                <label for="member-email">Email address <span aria-hidden="true">*</span></label>
+                                <input id="member-email" name="email" type="email" autocomplete="email" placeholder="example@email.com" required aria-describedby="email-error">
+                                <span id="email-error" class="error-message" aria-live="polite"></span>
+                            </div>
+                            <div class="field">
+                                <label for="member-phone">Phone number <span aria-hidden="true">*</span></label>
+                                <input id="member-phone" name="phone" type="tel" autocomplete="tel" placeholder="555-123-4567" required aria-describedby="phone-error">
+                                <span id="phone-error" class="error-message" aria-live="polite"></span>
+                            </div>
+                            <div class="field">
+                                <label for="member-age">Age <span aria-hidden="true">*</span></label>
+                                <input id="member-age" name="age" type="text" inputmode="numeric" placeholder="Enter your age" required aria-describedby="age-error guardian-note">
+                                <span id="age-error" class="error-message" aria-live="polite"></span>
+                            </div>
+                            <div class="field">
+                                <label for="member-birthday">Date of birth <span aria-hidden="true">*</span></label>
+                                <input id="member-birthday" name="birthday" type="date" required aria-describedby="birthday-error">
+                                <span id="birthday-error" class="error-message" aria-live="polite"></span>
+                            </div>
+                            <div id="guardian-area" class="guardian-area" hidden>
+                                <p id="guardian-note">Ages 15–17 require an adult or guardian to accompany the member.</p>
+                                <label class="checkbox-label" for="guardian-confirm">
+                                    <input type="checkbox" id="guardian-confirm" name="guardianConfirm"> I understand I need an adult or guardian.
+                                </label>
+                                <span id="guardian-error" class="error-message" aria-live="polite"></span>
+                            </div>
+                        </fieldset>
+                        <fieldset>
+                            <legend>Membership Details</legend>
+                            <div class="field">
+                                <label for="member-plan">Membership plan <span aria-hidden="true">*</span></label>
+                                <select id="member-plan" name="plan" required aria-describedby="plan-error">
+                                    <option value="">Select a membership</option>
+                                    <option value="basic">Basic - $25/month</option>
+                                    <option value="premium">Premium - $40/month</option>
+                                    <option value="student">Student - $20/month</option>
+                                </select>
+                                <span id="plan-error" class="error-message" aria-live="polite"></span>
+                                <p id="plan-details" class="field-hint">Choose a plan to view its benefits.</p>
+                            </div>
+                            <div class="field">
+                                <label for="member-goal">Fitness goal <span aria-hidden="true">*</span></label>
+                                <select id="member-goal" name="goal" required aria-describedby="goal-error">
+                                    <option value="">Choose a goal</option>
+                                    <option value="strength">Build strength</option>
+                                    <option value="cardio">Improve endurance</option>
+                                    <option value="health">General fitness</option>
+                                    <option value="flexibility">Improve flexibility</option>
+                                </select>
+                                <span id="goal-error" class="error-message" aria-live="polite"></span>
+                            </div>
+                            <div class="field">
+                                <label for="member-time">Preferred workout time <span aria-hidden="true">*</span></label>
+                                <select id="member-time" name="time" required aria-describedby="time-error">
+                                    <option value="">Choose a time</option>
+                                    <option value="morning">Morning</option>
+                                    <option value="afternoon">Afternoon</option>
+                                    <option value="evening">Evening</option>
+                                    <option value="overnight">Overnight</option>
+                                </select>
+                                <span id="time-error" class="error-message" aria-live="polite"></span>
+                            </div>
+                            <div class="field">
+                                <label for="home-location">Preferred Queens location <span aria-hidden="true">*</span></label>
+                                <select id="home-location" name="location" required aria-describedby="location-error">
+                                    <option value="">Choose a proposed area</option>
+                                    <option value="jamaica">Jamaica</option>
+                                    <option value="flushing">Flushing</option>
+                                    <option value="astoria">Astoria</option>
+                                    <option value="forest-hills">Forest Hills</option>
+                                </select>
+                                <span id="location-error" class="error-message" aria-live="polite"></span>
+                            </div>
+                        </fieldset>
+                        <fieldset>
+                            <legend>Agreement</legend>
+                            <label class="checkbox-label" for="member-terms">
+                                <input id="member-terms" name="terms" type="checkbox" required> I agree to the example membership policies listed above.
+                            </label>
+                            <span id="terms-error" class="error-message" aria-live="polite"></span>
+                        </fieldset>
+                        <button type="submit" class="primary-button">Submit Registration</button>
+                        <button type="reset" class="secondary-button">Clear Form</button>
+                        <p id="form-message" class="status-message" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+                <aside class="registration-info">
+                    <h3>Membership Notes</h3>
+                    <ul>
+                        <li>Open 24/7, including weekends.</li>
+                        <li>Minimum age: 15.</li>
+                        <li>People ages 15–17 require an adult.</li>
+                        <li>Proposed birthday gift: $25.</li>
+                        <li>Optional physical access card: $50.</li>
+                    </ul>
+                    <p>No payment details are collected in this demo.</p>
+                </aside>
+            </div>
+        </section>
+
+        <section class="page-section credits">
+            <h2>Image Credits</h2>
+            <p>gym-membership.jpg — reception photo supplied for the project. Verify its photographer, source, and reuse permission before publishing.</p>
+        </section>
+    </main>
+
+    <!-- Footer links are repeated on every page for easy navigation. -->
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <p>Monday's Fitness | Student website project | Queens, New York</p>
+            <p><a href="index.html">Home</a> | <a href="register.html">Registration</a> | <a href="creativity.html">Tracker</a></p>
+            <p class="small-note">This registration is a demo. Nothing is sent to a gym or payment system.</p>
+        </div>
+    </footer>
+</body>
+</html>

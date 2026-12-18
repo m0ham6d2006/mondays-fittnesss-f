@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Monday's Fitness is a class project for a proposed 24-hour gym in Queens, New York.">
+    <title>Monday's Fitness | Home</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body data-page="home">
+    <!-- All three pages use the same header and navigation. -->
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="site-name" href="index.html">Monday's Fitness</a>
+            <p class="tagline">No excuses, even on Mondays.</p>
+        </div>
+    </header>
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="wrap nav-links">
+            <a class="current" aria-current="page" href="index.html">Home</a>
+            <a href="register.html">Membership Registration</a>
+            <a href="creativity.html">Workout Tracker</a>
+        </div>
+    </nav>
+
+    <main class="wrap">
+        <!-- Introduction to the proposed gym and its main purpose. -->
+        <section class="hero page-section" id="welcome">
+            <div class="hero-text">
+                <h1>Welcome to Monday's Fitness</h1>
+                <p>Monday's Fitness is a gym idea built around staying active, even after a hard weekend. We want to make it easier for everyday gymgoers to show up and keep going.</p>
+                <p>Our proposed gym would be open 24 hours a day, including weekends, and offer modern equipment and flexible membership options.</p>
+                <a class="link-button" href="register.html">See membership options</a>
+            </div>
+            <figure class="hero-image">
+                <img src="images/gym-main.jpg" alt="Woman exercising with a barbell in a gym">
+                <figcaption>Training at the gym.</figcaption>
+            </figure>
+        </section>
+
+        <section class="page-section clear-section" id="about">
+            <h2>About Us</h2>
+            <aside class="side-note">
+                <h3>Our goal</h3>
+                <p>Keep moving, stay consistent, and start the week strong.</p>
+            </aside>
+            <p>Our gym is designed for people who want to improve their health, build strength, or simply exercise regularly. Members would have access to training equipment, fitness areas, and proposed seasonal discounts.</p>
+            <p>We also plan to offer a $25 birthday gift card that members could use for gym apparel, vending machines, or membership payments. The gym would use an app for check-ins, with a physical membership card available as a backup for a proposed $50 fee.</p>
+        </section>
+
+        <!-- The equipment list satisfies the unordered-list requirement. -->
+        <section class="page-section" id="equipment">
+            <h2>Gym Equipment</h2>
+            <p>Members would have a range of machines for cardio and strength training.</p>
+            <div class="two-column">
+                <div>
+                    <ul>
+                        <li>Smith machines</li>
+                        <li>Cable machines</li>
+                        <li>Hack squat machines</li>
+                        <li>Stair climbers</li>
+                        <li>Smart treadmills</li>
+                        <li>Stationary bikes</li>
+                        <li>Rowing machines</li>
+                        <li>Digital resistance machines</li>
+                        <li>Calisthenics equipment</li>
+                    </ul>
+                </div>
+                <figure class="content-image">
+                    <img src="images/gym-equipment.jpg" alt="Gym training floor with weight machines and benches">
+                    <figcaption>Weight training equipment.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- A table is used to show the proposed opening hours. -->
+        <section class="page-section" id="hours">
+            <h2>Gym Hours</h2>
+            <p>Monday's Fitness would be open all day, every day.</p>
+            <div class="table-scroll">
+                <table>
+                    <caption>Proposed hours of operation</caption>
+                    <thead>
+                        <tr><th scope="col">Days</th><th scope="col">Hours</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Monday - Friday</td><td>Open 24 hours</td></tr>
+                        <tr><td>Saturday - Sunday</td><td>Open 24 hours</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="page-section" id="memberships">
+            <h2>Membership Plans</h2>
+            <p>These are example prices for our gym concept, not active commercial offers.</p>
+            <div class="table-scroll">
+                <table>
+                    <caption>Example monthly membership prices</caption>
+                    <thead>
+                        <tr><th scope="col">Plan</th><th scope="col">Monthly Price</th><th scope="col">Included</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Basic</td><td>$25</td><td>24/7 gym access</td></tr>
+                        <tr><td>Premium</td><td>$40</td><td>Gym access and group classes</td></tr>
+                        <tr><td>Student</td><td>$20</td><td>24/7 access with student verification</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p><a href="register.html">Go to the membership registration demo</a></p>
+        </section>
+
+        <section class="page-section" id="locations">
+            <h2>Proposed Queens Locations</h2>
+            <p>We would like to grow to four locations in Queens, New York. These are planning areas, not operating gym addresses.</p>
+            <ol class="location-list">
+                <li>Jamaica</li>
+                <li>Flushing</li>
+                <li>Astoria</li>
+                <li>Forest Hills</li>
+            </ol>
+            <h3>Visit Us</h3>
+            <p>This map shows Queens as the general area for our proposed gym locations.</p>
+            <address>Proposed service area: Queens, New York City, NY</address>
+            <p><a href="https://www.google.com/maps?q=Queens%2C%20New%20York" target="_blank" rel="noopener noreferrer">Open the Queens map in a new tab</a></p>
+            <div class="map-frame">
+                <iframe title="Map of Queens, New York" src="https://www.google.com/maps?q=Queens%2C%20New%20York&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+
+        <section class="page-section" id="policies">
+            <h2>Gym Information and Policies</h2>
+            <article>
+                <h3>Age policy</h3>
+                <p>The proposed minimum age is 15. Members ages 15 through 17 must come with an adult or guardian.</p>
+            </article>
+            <article>
+                <h3>Classes and guest visits</h3>
+                <p>Premium members could join group fitness classes. Guest visits would follow each location's posted policies.</p>
+            </article>
+            <article>
+                <h3>Cancellation</h3>
+                <p>Our concept includes monthly memberships. Final cancellation terms would be clearly listed before any real purchase.</p>
+            </article>
+        </section>
+
+        <section class="page-section" id="programs">
+            <h2>Programs and Staff</h2>
+            <p>Our proposed programs include strength training, cardio workouts, flexibility classes, and beginner fitness sessions. The gym concept would include front desk staff, trainers, and cleaning staff to support members.</p>
+            <p>Classes would be scheduled during the week, while the gym floor would remain accessible all day.</p>
+        </section>
+
+        <section class="page-section" id="faq">
+            <h2>Frequently Asked Questions</h2>
+            <h3>Will the gym be open on weekends?</h3>
+            <p>Yes. The proposed schedule is 24 hours a day, seven days a week.</p>
+            <h3>What happens if I cannot use the mobile app?</h3>
+            <p>Members could use a physical ID card or ask front desk staff for assistance.</p>
+            <h3>Is Monday's Fitness a real business?</h3>
+            <p>No. This website is a student project demonstrating a proposed gym.</p>
+            <h3>Gym Terms</h3>
+            <dl>
+                <dt>24/7 access</dt>
+                <dd>Members can use the proposed gym at any time of day.</dd>
+                <dt>Group class</dt>
+                <dd>A scheduled workout led by a trainer.</dd>
+                <dt>Guest pass</dt>
+                <dd>A temporary entry option for a visitor.</dd>
+            </dl>
+        </section>
+
+        <!-- Confirm each uploaded photo's original creator, source, and reuse rights before publishing. -->
+        <section class="page-section credits" id="image-credits">
+            <h2>Image Credits</h2>
+            <p>Images supplied for the project. Original photographer, source URL, and license still need to be confirmed before public publishing.</p>
+            <ul>
+                <li>gym-main.jpg — barbell squat photograph; source and license to verify.</li>
+                <li>gym-equipment.jpg — weight machines photograph; source and license to verify.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <p>Monday's Fitness | Student website project | Queens, New York</p>
+            <p><a href="index.html">Home</a> | <a href="register.html">Registration</a> | <a href="creativity.html">Tracker</a></p>
+            <p class="small-note">Concept website only. No actual memberships are sold.</p>
+        </div>
+    </footer>
+</body>
+</html>
