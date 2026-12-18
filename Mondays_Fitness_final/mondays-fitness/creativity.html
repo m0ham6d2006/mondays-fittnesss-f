@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Interactive gym attendance tracker for Monday's Fitness, a student gym website concept.">
+    <title>Monday's Fitness | Workout Tracker</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body data-page="creativity">
+    <!-- The navigation is the same as on the other two pages. -->
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="site-name" href="index.html">Monday's Fitness</a>
+            <p class="tagline">No excuses, even on Mondays.</p>
+        </div>
+    </header>
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="wrap nav-links">
+            <a href="index.html">Home</a>
+            <a href="register.html">Membership Registration</a>
+            <a class="current" aria-current="page" href="creativity.html">Workout Tracker</a>
+        </div>
+    </nav>
+
+    <main class="wrap">
+        <section class="page-section">
+            <h1>Workout Tracker</h1>
+            <p>Use this page to record days you visit the gym. It will calculate your visits for the week, month, year, and past four calendar years.</p>
+            <figure class="narrow-image">
+                <img src="images/gym-workout.jpg" alt="Athlete performing a calisthenics balance exercise">
+                <figcaption>Calisthenics training.</figcaption>
+            </figure>
+            <p class="small-note">This is a local demo tracker. Your attendance is stored only in this browser, not in a real gym account.</p>
+        </section>
+
+        <!-- Event listeners in script.js control these buttons. -->
+        <section class="page-section" id="track-a-visit">
+            <h2>Record a Gym Visit</h2>
+            <div class="tracker-controls">
+                <div class="field">
+                    <label for="visit-date">Date of your gym visit</label>
+                    <input type="date" id="visit-date" name="visitDate">
+                </div>
+                <button type="button" class="primary-button" id="add-visit">Record Visit</button>
+                <button type="button" class="secondary-button" id="load-samples">Load Example Visits</button>
+                <button type="button" class="secondary-button" id="remove-visit">Remove Last Visit</button>
+                <button type="button" class="danger-button" id="clear-visits">Clear All Visits</button>
+            </div>
+            <p id="tracker-message" class="status-message" role="status" aria-live="polite"></p>
+        </section>
+
+        <!-- JavaScript updates the counters without reloading the page. -->
+        <section class="page-section" id="statistics">
+            <h2>My Attendance Statistics</h2>
+            <div class="stats-grid">
+                <article class="stat-card"><h3>This Week</h3><p id="weekly-count" class="stat-number">0</p></article>
+                <article class="stat-card"><h3>This Month</h3><p id="monthly-count" class="stat-number">0</p></article>
+                <article class="stat-card"><h3>This Year</h3><p id="yearly-count" class="stat-number">0</p></article>
+                <article class="stat-card"><h3>Last 4 Calendar Years</h3><p id="four-year-count" class="stat-number">0</p></article>
+            </div>
+            <p id="motivation-message" class="motivation-message" aria-live="polite">Record your first workout to get started.</p>
+        </section>
+
+        <section class="page-section" id="activity-chart">
+            <h2>Visits Over the Last Six Months</h2>
+            <div class="chart-wrap">
+                <div id="monthly-chart" class="bar-chart" role="img" aria-label="Bar chart showing your gym visits during the last six months"></div>
+            </div>
+        </section>
+
+        <section class="page-section" id="highs-lows">
+            <h2>Most and Least Active Periods</h2>
+            <p>This shows your busiest and quietest week from the past eight weeks, month from the past twelve months, and year from the last four calendar years.</p>
+            <div class="table-scroll">
+                <table>
+                    <caption>Workout activity comparisons</caption>
+                    <thead><tr><th scope="col">Period</th><th scope="col">Most Visits</th><th scope="col">Least Visits</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Week</th><td id="best-week">—</td><td id="worst-week">—</td></tr>
+                        <tr><th scope="row">Month</th><td id="best-month">—</td><td id="worst-month">—</td></tr>
+                        <tr><th scope="row">Year</th><td id="best-year">—</td><td id="worst-year">—</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="page-section" id="recent-history">
+            <h2>Recent Gym Visits</h2>
+            <ol id="recent-visits" class="visit-list"><li>No visits have been recorded yet.</li></ol>
+        </section>
+
+        <!-- Explain the feature and the code concepts demonstrated. -->
+        <section class="page-section" id="how-it-works">
+            <h2>How This Tracker Works</h2>
+            <p>JavaScript uses an array to store visit dates. Functions calculate totals, loops check each date, and conditional statements determine which attendance message appears. Buttons use event listeners to update the page.</p>
+            <p>Use “Load Example Visits” to add practice records so you can test and explain the feature. “Clear All Visits” removes those practice records.</p>
+        </section>
+
+        <section class="page-section credits">
+            <h2>Image Credits</h2>
+            <p>gym-workout.jpg — calisthenics photo supplied for the project. Verify its photographer, source, and reuse permission before publishing.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <p>Monday's Fitness | Student website project | Queens, New York</p>
+            <p><a href="index.html">Home</a> | <a href="register.html">Registration</a> | <a href="creativity.html">Tracker</a></p>
+            <p class="small-note">Exercise records stay in your browser on this device.</p>
+        </div>
+    </footer>
+</body>
+</html>

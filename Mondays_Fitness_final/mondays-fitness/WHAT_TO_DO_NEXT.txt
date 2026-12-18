@@ -1,0 +1,20 @@
+CHECKLIST — MONDAY'S FITNESS
+----------------------------
+[ ] Extract the ZIP on your HP laptop.
+[ ] Open index.html in Microsoft Edge.
+[ ] Test the Home, Registration, and Tracker links.
+[ ] Replace ALL four image placeholders with photos you are allowed to use.
+[ ] Write image credits for each photo.
+[ ] Review and adapt code yourself, as required by your class policy.
+[ ] Test each registration invalid-input case and successful submission.
+[ ] Test adding/removing tracker visits and loading example data.
+[ ] Validate all three HTML pages and the CSS; fix errors.
+[ ] Screenshot the project folder structure in File Explorer.
+[ ] Screenshot the form tests and validation results.
+[ ] Prepare the three wireframes.
+[ ] Finish the report with URLs, code explanation, challenges, and credits.
+[ ] Publish your own completed site to GitHub Pages.
+[ ] Recheck all three pages online.
+[ ] Prepare for the in-class demonstration.
+
+IMAGES ADDED: Four uploaded photos are already wired into the HTML. Confirm image licenses and fill out Image Credits before publishing.

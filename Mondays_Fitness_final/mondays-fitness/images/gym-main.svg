@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="510" viewBox="0 0 880 510" role="img" aria-labelledby="t d">
+<title id="t">GYM PHOTO placeholder</title><desc id="d">Replace this with a photo you have permission to use.</desc>
+<rect width="880" height="510" fill="#e9eef4"/>
+<rect x="30" y="30" width="820" height="450" rx="8" fill="#f9fbfd" stroke="#a9b9cc" stroke-width="3" stroke-dasharray="12 8"/>
+<rect x="343" y="130" width="194" height="110" rx="8" fill="#d6e2ef" stroke="#7898b6" stroke-width="3"/>
+<circle cx="413" cy="167" r="19" fill="#6b8ba8"/><path d="M365 218 L413 180 L446 200 L475 167 L514 218 Z" fill="#6b8ba8"/>
+<text x="440" y="300" font-size="40" font-family="Arial, sans-serif" text-anchor="middle" fill="#27425d" font-weight="bold">GYM PHOTO</text>
+<text x="440" y="349" font-size="25" font-family="Arial, sans-serif" text-anchor="middle" fill="#526a82">Gym entrance or training floor</text>
+<text x="440" y="390" font-size="21" font-family="Arial, sans-serif" text-anchor="middle" fill="#667a90">Replace this placeholder before submitting</text>
+</svg>
